@@ -1,5 +1,5 @@
 # Applied AI Solutions for Business and Technology<br>
-**Your Name**<br>
+**Abdul Memon**<br>
 *CIS 5523 – Applied AI for Business | SBU Worldwide Campus*<br>
 
 ---
