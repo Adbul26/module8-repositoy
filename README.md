@@ -38,6 +38,6 @@ Project 7 Chapter 16: Natural Language Processing<br>
 ---
 
 ## Link to the Project Notebooks:<br>
-[Link to Project on Google](https://PASTE-YOUR-PUBLIC-GOOGLE-DRIVE-FOLDER-LINK-HERE)<br>
+[Link to Project on Google](https://drive.google.com/drive/home)<br>
 
 All projects are stored in the **AI_For_Business** Google Drive folder (Project 1 as a Word document; Projects 2–7 as Google Colab notebooks).<br>
